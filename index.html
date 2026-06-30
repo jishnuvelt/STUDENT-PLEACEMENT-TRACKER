@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Placement Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Student Placement Tracker</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Companies</a>
+            <a href="#">Applications</a>
+            <a href="#">Profile</a>
+            <a href="form4.html" class="auth-button">Login/Register</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Track Your Placement Journey</h2>
+        <p>Manage applications, interviews, and placement status in one place.</p>
+        <button>Get Started</button>
+    </section>
+
+    <section class="stats">
+        <div class="card">
+            <h3>15</h3>
+            <p>Applications Sent</p>
+        </div>
+
+        <div class="card">
+            <h3>5</h3>
+            <p>Interviews Scheduled</p>
+        </div>
+
+        <div class="card">
+            <h3>2</h3>
+            <p>Offers Received</p>
+        </div>
+
+        <div class="card">
+            <h3>80%</h3>
+            <p>Profile Completion</p>
+        </div>
+    </section>
+
+    <section class="table-section">
+        <h2>Application Status</h2>
+
+        <table>
+            <tr>
+                <th>Company</th>
+                <th>Role</th>
+                <th>Status</th>
+                <th>Interview Date</th>
+            </tr>
+
+            <tr>
+                <td>Infosys</td>
+                <td>System Engineer</td>
+                <td class="selected">Selected</td>
+                <td>20-07-2026</td>
+            </tr>
+
+            <tr>
+                <td>TCS</td>
+                <td>Developer</td>
+                <td class="pending">Pending</td>
+                <td>25-07-2026</td>
+            </tr>
+
+            <tr>
+                <td>Wipro</td>
+                <td>Project Engineer</td>
+                <td class="rejected">Rejected</td>
+                <td>15-07-2026</td>
+            </tr>
+        </table>
+    </section>
+
+    <section class="form-section">
+        <h2>Add New Application</h2>
+
+        <form>
+            <input type="text" placeholder="Company Name">
+            <input type="text" placeholder="Job Role">
+            <input type="date">
+            <select>
+                <option>Status</option>
+                <option>Pending</option>
+                <option>Selected</option>
+                <option>Rejected</option>
+            </select>
+
+            <button type="submit">Add Application</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 Student Placement Tracker</p>
+    </footer>
+
+</body>
+</html>
